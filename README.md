@@ -87,25 +87,6 @@ se215/
 | `npx tsc --noEmit` | Kiểm tra lỗi TypeScript |
 | `npm run lint` | Kiểm tra code style (nếu đã cấu hình) |
 
-## Quy tắc làm việc nhóm
-
-- Luôn `git pull` trước khi bắt đầu sửa code.
-- Commit nhỏ, thông điệp rõ ràng, push sớm sau khi xong.
-- Mỗi tính năng làm trên một nhánh riêng, ví dụ `feature/ten-tinh-nang`, sau đó tạo Pull Request vào `main`.
-- File `src/design/LearningMoreScreens.tsx` rất dài (~4500 dòng), nếu cần sửa hãy báo trong nhóm trước để tránh conflict.
-
-```bash
-git checkout -b feature/ten-tinh-nang
-git add .
-git commit -m "Mô tả thay đổi"
-git push -u origin feature/ten-tinh-nang
-```
-
-## Xử lý lỗi thường gặp
-
-**Báo Node.js quá cũ.** Cập nhật Node lên bản >= 22.13.0 (ví dụ bằng `nvm install 22 && nvm use 22`), sau đó xóa `node_modules` và chạy lại `npm install`.
-
-**Cổng 8081 đang được sử dụng.** Một phiên Expo khác đang chạy. Tắt phiên đó hoặc chọn `Y` để dùng cổng 8082.
 
 **Expo Go báo lệch phiên bản SDK.** Cập nhật SDK của dự án:
 
@@ -115,22 +96,3 @@ npx expo install --fix
 ```
 
 **Không quét được QR / app không tải.** Kiểm tra cùng Wi-Fi, tắt VPN, hoặc dùng `npx expo start --tunnel`.
-
-**Lỗi lạ sau khi pull code mới.**
-
-```bash
-rm -rf node_modules
-npm install
-npx expo start -c
-```
-
-## Thành viên nhóm
-
-| Họ tên | MSSV | Vai trò |
-|---|---|---|
-| ... | ... | ... |
-| ... | ... | ... |
-
-## Giấy phép
-
-Xem file [LICENSE](./LICENSE).
