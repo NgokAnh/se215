@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "name": "4 tab điều hướng",
+      "passed": true
+    },
+    {
+      "name": "Lịch: đổi ngày và hoàn thành nhiệm vụ",
+      "passed": false,
+      "error": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('checkbox').nth(1).and(locator('[aria-checked=\"true\"]')) to be visible\u001b[22m\n"
+    },
+    {
+      "name": "Thư viện: tìm kiếm rỗng và kiểm tra định dạng",
+      "passed": true
+    },
+    {
+      "name": "Flashcard: lật thẻ và sang thẻ mới",
+      "passed": true
+    },
+    {
+      "name": "Quiz: chọn đáp án, đánh dấu, nộp bài",
+      "passed": false,
+      "error": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('radio').first().and(locator('[aria-checked=\"true\"]')) to be visible\u001b[22m\n"
+    }
+  ],
+  "errors": []
+}

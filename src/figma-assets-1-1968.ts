@@ -1,0 +1,15 @@
+export default {
+ imgAb6AXuCWl8ZusJXrUc5YzBslt5Gm4Na0WseJTvBZkvYuUvoabgWpTDkToBfiGPqo8LKkBxIqvnhy4PIon2ZCaYumxUqaDVllN1IgsOaEzQaWnLvbWrCbHpVvWrZiTkt46V6E70BcjTxEt7EJnQlpn1VssFvnQgIhxo8VerBzcgsZBdwPp2Rifp924ZVl4TolSvpzq3JJ2Y22Ltv8ZhyRhrwXs5VicgM0UUoGPia2W: require('../assets/figma/1-1968/f43ce74761227b63.png'),
+ imgContainer: require('../assets/figma/1-1968/960d5690eab2271a.svg'),
+ imgContainer1: require('../assets/figma/1-1968/4f40ffcbf6ba9c42.svg'),
+ imgIcon: require('../assets/figma/1-1968/9668e6f7d3b5cd41.svg'),
+ imgIcon1: require('../assets/figma/1-1968/6b8e9877e8a74bd1.svg'),
+ imgContainer2: require('../assets/figma/1-1968/33e7da72efc7af32.svg'),
+ imgIcon2: require('../assets/figma/1-1968/9973babde05ccc05.svg'),
+ imgContainer3: require('../assets/figma/1-1968/b07f659650d4993c.svg'),
+ imgContainer4: require('../assets/figma/1-1968/40f45c83ac42deab.svg'),
+ imgContainer5: require('../assets/figma/1-1968/aba65d7160344729.svg'),
+ imgContainer6: require('../assets/figma/1-1968/2883bd99ab993e3e.svg'),
+ imgContainer7: require('../assets/figma/1-1968/7ba4bf8950970c34.svg'),
+ imgContainer8: require('../assets/figma/1-1968/2bb1ac0568df24a4.svg'),
+};

@@ -1,0 +1,32 @@
+import React,{useState} from 'react';
+import {KeyboardAvoidingView,Platform,Pressable,ScrollView,StyleSheet,Text,View} from 'react-native';
+import {SafeAreaView} from 'react-native-safe-area-context';
+import {useLocalSearchParams,useRouter} from 'expo-router';
+import FigmaHome from '../FigmaHome';
+import {FigmaLearning,NavigationIcon} from '../FigmaTabs';
+import LearningScreens from './LearningScreens';
+import CareerScreens from './CareerScreens';
+import CommunityScreens from './CommunityScreens';
+import AccountScreens from './AccountScreens';
+import AssistantScreens from './AssistantScreens';
+import {aliases,allScreens,groups} from './catalog';
+const initialTasks=[{id:1,title:'Nộp báo cáo đồ án giữa kỳ',subject:'SE215',due:'23:59 Hôm nay (còn 14 giờ)',done:false},{id:2,title:'Nộp bản thiết kế giao diện',subject:'IT008',due:'23:59 Thứ 6, 17/10 (còn 2 ngày)',done:false}];
+const events=[{id:1,title:'Lập trình di động',subject:'Phòng B1.02',time:'07:30–09:00',day:'Hôm nay'},{id:2,title:'Cấu trúc dữ liệu và giải thuật',subject:'Phòng B1.03',time:'10:00–12:00',day:'Hôm nay'},{id:3,title:'Làm đồ án nhóm',subject:'Thư viện UIT',time:'14:00–16:00',day:'Hôm nay',group:true}];
+export default function DesignApp(){
+ const router=useRouter();const params=useLocalSearchParams<{screen?:string}>();
+ const screen=params.screen||'1:208';const [tasks,setTasks]=useState(initialTasks);
+ const go=(target:string)=>{const id=aliases[target]??target;if(allScreens.includes(id))router.push({pathname:'/',params:{screen:id}});};
+ const showNavigation=['1:66','1:293','1:466','1:611','1:1023','1:1188','1:1419','1:2129','1:2538','1:3055','1:3660','1:5039','1:5373','1:6182','1:17897'].includes(screen);
+ const active=screen==='1:66'?0:groups.learning.includes(screen)||screen==='1:611'?1:groups.community.includes(screen)?2:3;
+ let content:React.ReactNode;
+ if(screen==='1:66')content=<View style={{padding:16}}><FigmaHome name="Quốc Sang" tasks={tasks} events={events} go={go} toggleTask={id=>setTasks(old=>old.map(t=>t.id===id?{...t,done:!t.done}:t))}/></View>;
+ else if(screen==='1:611')content=<View style={{padding:16,paddingTop:18}}><FigmaLearning go={go}/></View>;
+ else if(groups.learning.includes(screen))content=<LearningScreens screen={screen} go={go}/>;
+ else if(groups.career.includes(screen))content=<CareerScreens screen={screen} go={go}/>;
+ else if(groups.community.includes(screen))content=<CommunityScreens screen={screen} go={go}/>;
+ else if(groups.account.includes(screen))content=<AccountScreens screen={screen} go={go}/>;
+ else if(groups.assistant.includes(screen))content=<AssistantScreens screen={screen} go={go}/>;
+ else content=<View style={{padding:24}}><Text>Không tìm thấy màn hình.</Text><Pressable onPress={()=>go('1:66')}><Text>Về trang chủ</Text></Pressable></View>;
+ return <SafeAreaView style={s.safe} edges={['top','bottom']}><KeyboardAvoidingView style={s.app} behavior={Platform.OS==='ios'?'padding':undefined}><ScrollView key={screen} keyboardShouldPersistTaps="handled" contentContainerStyle={s.content}>{content}</ScrollView>{showNavigation?<View style={s.nav}>{['1:66','1:611','1:1023','1:1188'].map((id,i)=><Pressable key={id} accessibilityRole="tab" accessibilityState={{selected:active===i}} accessibilityLabel={['Trang chủ','Học tập','Cộng đồng','Cá nhân'][i]} onPress={()=>router.replace({pathname:'/',params:{screen:id}})} style={s.tab}><NavigationIcon index={i} selected={active===i}/><Text style={[s.label,active===i&&s.selected]}>{['Trang chủ','Học tập','Cộng đồng','Cá nhân'][i]}</Text></Pressable>)}</View>:null}</KeyboardAvoidingView></SafeAreaView>;
+}
+const s=StyleSheet.create({safe:{flex:1,backgroundColor:'#F9F9FF'},app:{flex:1,width:'100%',maxWidth:430,alignSelf:'center'},content:{flexGrow:1,paddingBottom:16},nav:{flexDirection:'row',paddingHorizontal:16,paddingBottom:16,height:80,borderTopWidth:1,borderTopColor:'#C3C6D7',backgroundColor:'#FFF'},tab:{flex:1,height:64,alignItems:'center',justifyContent:'center',gap:4},label:{fontFamily:'BeVietnamPro-Medium',fontSize:11,lineHeight:16,color:'#434655'},selected:{color:'#2B66FF'}});

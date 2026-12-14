@@ -1,0 +1,575 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/ceb8cc33-c59a-412a-9c70-879dc7e7d790";
+const imgContainer = `${assetPathPrefix}/6ed4cb4a767295a4.svg`;
+const imgContainer1 = `${assetPathPrefix}/7e6f10688a95e502.svg`;
+const imgContainer2 = `${assetPathPrefix}/a9aca319dc674e00.svg`;
+const imgContainer3 = `${assetPathPrefix}/74645fe7420779fd.svg`;
+const imgContainer4 = `${assetPathPrefix}/e64e222d2d9f35ec.svg`;
+const imgMargin = `${assetPathPrefix}/5f401a952be4fe0f.svg`;
+const imgContainer5 = `${assetPathPrefix}/3db1e66dcbe32cc7.svg`;
+const imgContainer6 = `${assetPathPrefix}/09f165463d2a836d.svg`;
+const imgContainer7 = `${assetPathPrefix}/f7083383dfa230ee.svg`;
+const imgContainer8 = `${assetPathPrefix}/181d4f3a80edda60.svg`;
+const imgContainer9 = `${assetPathPrefix}/66624c361972ab05.svg`;
+const imgContainer10 = `${assetPathPrefix}/b3588b8bcaa02a2b.svg`;
+const imgContainer11 = `${assetPathPrefix}/324d140859e138ed.svg`;
+const imgContainer12 = `${assetPathPrefix}/7ba4bf8950970c34.svg`;
+const imgContainer13 = `${assetPathPrefix}/a0202b3705042d3c.svg`;
+const imgContainer14 = `${assetPathPrefix}/2bb1ac0568df24a4.svg`;
+
+export default function Component09TomTtTrichXutBaiGing() {
+  return (
+    <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col items-start relative size-full" data-node-id="1:7270" data-name="09. Tóm tắt & Trích xuất bài giảng">
+      <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col items-start pt-[64px] px-[16px] relative shrink-0 w-full" data-node-id="1:7271" data-name="Main">
+        <div className="content-stretch flex flex-col items-start pb-[112px] relative shrink-0 w-full" data-node-id="1:7272" data-name="Container">
+          <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[6px] items-start p-[16px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7273" data-name="Section - Lecture Info Card">
+            <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_12px_-2px_#2b66ff0f,0px_4px_16px_-1px_#1e293b0a]" data-node-id="1:7274" data-name="Section - Lecture Info Card:shadow" />
+            <div className="content-stretch flex flex-col gap-[6px] items-start justify-center relative shrink-0 w-full" data-node-id="1:7275" data-name="Container">
+              <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex gap-[4px] items-center px-[10px] py-[4px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7276" data-name="Background">
+                <div className="h-[10.5px] relative shrink-0 w-[12.833px]" data-node-id="1:7277" data-name="Container">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer} />
+                </div>
+                <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chính\/mặc-định,#004cdc)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7279">
+                  <p className="leading-[14px]">{`IT003 • Cấu trúc Dữ liệu & Giải thuật`}</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[4px] items-center px-[10px] py-[4px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7280" data-name="Overlay">
+                <div className="absolute bg-[var(--hoàn-thành\/mặc-định,#00675e)] inset-0 opacity-10 rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="52:6870" data-name="Nền" />
+                <div className="relative shrink-0 size-[11.667px]" data-node-id="1:7281" data-name="Container">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer1} />
+                </div>
+                <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--hoàn-thành\/mặc-định,#00675e)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7283">
+                  <p className="leading-[14px]">14:00–16:30 • Hội trường E</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-start pt-[2px] relative shrink-0 w-full" data-node-id="1:7284" data-name="Heading 2">
+              <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[18px] text-[color:var(--chữ\/chính,#111c2d)] tracking-[-0.45px] w-full" data-node-id="1:7285">
+                <p className="leading-[24px] mb-0">Chương 5: Cây nhị phân tìm kiếm cân</p>
+                <p className="leading-[24px]">{`bằng (AVL Tree) & Xoay cây`}</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-between pt-[6px] relative shrink-0 w-full" data-node-id="1:7286" data-name="Container">
+              <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7287" data-name="Container">
+                <div className="content-stretch flex h-[32px] items-center justify-center relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-[31.08px]" data-node-id="1:7288" data-name="Overlay">
+                  <div className="absolute bg-[var(--chính\/mặc-định,#004cdc)] inset-0 opacity-10 rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="52:6869" data-name="Nền" />
+                  <div className="relative shrink-0 size-[12px]" data-node-id="1:7289" data-name="Container">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer2} />
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7291" data-name="Container">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7292" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/chính,#111c2d)] tracking-[0.12px] whitespace-nowrap" data-node-id="1:7293">
+                      <p className="leading-[16px]">ThS. Trần Tuấn Anh</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7294" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" data-node-id="1:7295">
+                      <p className="leading-[18px] mb-0">Khoa KHMT • Đại học</p>
+                      <p className="leading-[18px]">CNTT</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="bg-[var(--nền\/chọn,#dce1ff)] content-stretch flex gap-[4px] items-center pl-[10px] pr-[32.91px] py-[4px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7296" data-name="Background">
+                <div className="bg-[var(--chính\/mặc-định,#004cdc)] h-[6px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-[5.83px]" data-node-id="1:7297" data-name="Background" />
+                <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chính\/mặc-định,#004cdc)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7298">
+                  <p className="leading-[14px] mb-0">Ghi âm trực</p>
+                  <p className="leading-[14px]">tiếp</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start pt-[16px] relative shrink-0 w-full" data-node-id="1:7389" data-name="Section - UniBot AI Executive Summary:margin">
+            <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[12px] items-start p-[16px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7390" data-name="Section - UniBot AI Executive Summary">
+              <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_12px_-2px_#2b66ff0f,0px_4px_16px_-1px_#1e293b0a]" data-node-id="1:7391" data-name="Section - UniBot AI Executive Summary:shadow" />
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:7392" data-name="Container">
+                <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7393" data-name="Container">
+                  <div className="content-stretch flex h-[32px] items-center justify-center relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-[26.55px]" data-node-id="1:7394" data-name="Overlay">
+                    <div className="absolute bg-[var(--chính\/mặc-định,#004cdc)] inset-0 opacity-10 rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="52:6868" data-name="Nền" />
+                    <div className="h-[15.833px] relative shrink-0 w-[18.333px]" data-node-id="1:7395" data-name="Container">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer3} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7397" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7398" data-name="Heading 3">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7399">
+                        <p className="leading-[22px] mb-0">Tóm tắt cốt lõi UniBot</p>
+                        <p className="leading-[22px]">AI</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7400" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7401">
+                        <p className="leading-[14px] mb-0">Tự động cấu trúc từ giọng nói</p>
+                        <p className="leading-[14px]">giảng viên</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[3.99px] items-center pl-[10px] pr-[20.92px] py-[4px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7402" data-name="Overlay">
+                  <div className="absolute bg-[var(--hoàn-thành\/mặc-định,#00675e)] inset-0 opacity-15 rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="52:6867" data-name="Nền" />
+                  <div className="h-[11.375px] relative shrink-0 w-[11.917px]" data-node-id="1:7403" data-name="Container">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer4} />
+                  </div>
+                  <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--hoàn-thành\/mặc-định,#00675e)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7405">
+                    <p className="leading-[14px] mb-0">Chính xác</p>
+                    <p className="leading-[14px]">98%</p>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:7406" data-name="Core Points List">
+                <div className="bg-[var(--nền\/phụ-1,#f0f3ff)] content-stretch flex gap-[8px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7407" data-name="Point 1">
+                  <div className="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:7408" data-name="Margin">
+                    <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex items-center justify-center pb-[2.5px] pt-[1.5px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[24px]" data-node-id="1:7409" data-name="Background">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/trên-nền-màu,white)] text-center whitespace-nowrap" data-node-id="1:7410">
+                        <p className="leading-[20px]">1</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0" data-node-id="1:7411" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7412" data-name="Heading 4">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7413">
+                        <p className="leading-[18px]">Hệ số cân bằng (Balance Factor · BF)</p>
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] h-[58px] leading-[0] relative shrink-0 text-[13px] w-full whitespace-nowrap" data-node-id="1:7414" data-name="Paragraph">
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center left-0 text-[color:var(--chính\/mặc-định,#004cdc)] top-[10.5px]" data-node-id="1:7415">
+                        <p className="leading-[18px]">BF = Height(Trái) - Height(Phải)</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-[249.64px] not-italic text-[color:var(--chữ\/phụ,#434655)] top-[9px]" data-node-id="1:7416">
+                        <p className="leading-[18px]">.</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-0 not-italic text-[color:var(--chữ\/phụ,#434655)] top-[38px]" data-node-id="1:7417">
+                        <p className="leading-[18px] mb-0">Cây đạt chuẩn AVL khi mọi node đều thỏa</p>
+                        <p className="leading-[18px]">{`điều kiện `}</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Regular'] font-normal justify-center left-[59.31px] text-[color:var(--chữ\/chính,#111c2d)] top-[48.5px]" data-node-id="1:7418">
+                        <p className="leading-[18px]">{`BF ∈ {-1, 0, 1}`}</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-[176.34px] not-italic text-[color:var(--chữ\/phụ,#434655)] top-[47px]" data-node-id="1:7419">
+                        <p className="leading-[18px]">.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--nền\/phụ-1,#f0f3ff)] content-stretch flex gap-[8px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7420" data-name="Point 2">
+                  <div className="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:7421" data-name="Margin">
+                    <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex items-center justify-center pb-[2.5px] pt-[1.5px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[24px]" data-node-id="1:7422" data-name="Background">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/trên-nền-màu,white)] text-center whitespace-nowrap" data-node-id="1:7423">
+                        <p className="leading-[20px]">2</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[6px] items-start relative shrink-0" data-node-id="1:7424" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7425" data-name="Heading 4">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7426">
+                        <p className="leading-[18px] mb-0">{`4 Trường hợp mất cân bằng & Cách xử`}</p>
+                        <p className="leading-[18px]">lý</p>
+                      </div>
+                    </div>
+                    <div className="gap-x-[6px] gap-y-[6px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[___52px_52px_52px] relative shrink-0 w-full" data-node-id="1:7427" data-name="Container">
+                      <div className="bg-[var(--nền\/thẻ,white)] col-1 content-stretch flex flex-col items-start justify-self-stretch p-[8px] relative rounded-[var(--bo-góc\/8,8px)] row-1 self-start shrink-0" data-node-id="1:7428" data-name="Background">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#004cdc] text-[13px] whitespace-nowrap" data-node-id="1:7429">
+                          <p className="mb-0">
+                            <span className="leading-[18px]">LL:</span>
+                            <span className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic text-[#111c2d]">{` Xoay phải`}</span>
+                          </p>
+                          <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] text-[#111c2d]">(Right Rotation)</p>
+                        </div>
+                      </div>
+                      <div className="bg-[var(--nền\/thẻ,white)] col-2 content-stretch flex flex-col items-start justify-self-stretch p-[8px] relative rounded-[var(--bo-góc\/8,8px)] row-1 self-start shrink-0" data-node-id="1:7430" data-name="Background">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#004cdc] text-[13px] whitespace-nowrap" data-node-id="1:7431">
+                          <p className="mb-0">
+                            <span className="leading-[18px]">RR:</span>
+                            <span className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic text-[#111c2d]">{` Xoay trái`}</span>
+                          </p>
+                          <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] text-[#111c2d]">(Left Rotation)</p>
+                        </div>
+                      </div>
+                      <div className="bg-[var(--nền\/thẻ,white)] col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch p-[8px] relative rounded-[var(--bo-góc\/8,8px)] row-2 self-start shrink-0" data-node-id="1:7432" data-name="Background">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#712ae2] text-[13px] whitespace-nowrap" data-node-id="1:7433">
+                          <p className="mb-0">
+                            <span className="leading-[18px]">LR:</span>
+                            <span className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic text-[#111c2d]">{` Xoay trái node con trái, sau đó xoay`}</span>
+                          </p>
+                          <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] text-[#111c2d]">phải node cha</p>
+                        </div>
+                      </div>
+                      <div className="bg-[var(--nền\/thẻ,white)] col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch p-[8px] relative rounded-[var(--bo-góc\/8,8px)] row-3 self-start shrink-0" data-node-id="1:7434" data-name="Background">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[#712ae2] text-[13px] whitespace-nowrap" data-node-id="1:7435">
+                          <p className="mb-0">
+                            <span className="leading-[18px]">RL:</span>
+                            <span className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic text-[#111c2d]">{` Xoay phải node con phải, sau đó`}</span>
+                          </p>
+                          <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] text-[#111c2d]">xoay trái node cha</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--nền\/phụ-1,#f0f3ff)] content-stretch flex gap-[8px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7436" data-name="Point 3">
+                  <div className="content-stretch flex flex-col h-[26px] items-start pt-[2px] relative shrink-0 w-[24px]" data-node-id="1:7437" data-name="Margin">
+                    <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex items-center justify-center pb-[2.5px] pt-[1.5px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[24px]" data-node-id="1:7438" data-name="Background">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/trên-nền-màu,white)] text-center whitespace-nowrap" data-node-id="1:7439">
+                        <p className="leading-[20px]">3</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0" data-node-id="1:7440" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7441" data-name="Heading 4">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7442">
+                        <p className="leading-[18px]">Độ phức tạp thời gian đảm bảo</p>
+                      </div>
+                    </div>
+                    <div className="[word-break:break-word] h-[80px] leading-[0] relative shrink-0 text-[13px] w-full whitespace-nowrap" data-node-id="1:7443" data-name="Paragraph">
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-0 not-italic text-[color:var(--chữ\/phụ,#434655)] top-[9px]" data-node-id="1:7444">
+                        <p className="leading-[18px]">{`Nhờ chiều cao cây luôn được giữ ở mức `}</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Regular'] font-normal justify-center left-[249.59px] text-[color:var(--chữ\/chính,#111c2d)] top-[10.5px]" data-node-id="1:7445">
+                        <p className="leading-[18px]">h</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Regular'] font-normal justify-center left-0 text-[color:var(--chữ\/chính,#111c2d)] top-[30.5px]" data-node-id="1:7446">
+                        <p className="leading-[18px]">= O(log N)</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-[78.02px] not-italic text-[color:var(--chữ\/phụ,#434655)] top-[29px]" data-node-id="1:7447">
+                        <p className="leading-[18px]">, các thao tác Tìm kiếm, Chèn</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-0 not-italic text-[color:var(--chữ\/phụ,#434655)] top-[49px]" data-node-id="1:7448">
+                        <p className="leading-[18px]">{`(Insert), Xóa (Delete) đều đạt tối ưu `}</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center left-[229.2px] text-[color:var(--chính\/mặc-định,#004cdc)] top-[50.5px]" data-node-id="1:7449">
+                        <p className="leading-[18px]">O(log</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center left-0 text-[color:var(--chính\/mặc-định,#004cdc)] top-[70.5px]" data-node-id="1:7450">
+                        <p className="leading-[18px]">N)</p>
+                      </div>
+                      <div className="-translate-y-1/2 absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center left-[15.61px] not-italic text-[color:var(--chữ\/phụ,#434655)] top-[69px]" data-node-id="1:7451">
+                        <p className="leading-[18px]">{` trong mọi trường hợp.`}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--ai\/nền,#eaddff)] content-stretch flex gap-[8px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7452" data-name="Important Teacher Note (Orange Callout)">
+                  <div className="h-[17.833px] relative shrink-0 w-[18.333px]" data-node-id="1:7453" data-name="Margin">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMargin} />
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[4px] items-start relative shrink-0" data-node-id="1:7455" data-name="Container">
+                    <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="1:7456" data-name="Container">
+                      <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7457" data-name="Container">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Bold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--ai\/chữ-trên-nền,#25005a)] tracking-[0.12px] whitespace-nowrap" data-node-id="1:7458">
+                          <p className="leading-[16px]">Dặn dò của Giảng viên (Đề thi)</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7459" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Italic'] italic justify-center leading-[0] relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7460">
+                        <p className="leading-[18px] mb-0">“Bài tập lớn và câu hỏi thi tự luận 3 điểm</p>
+                        <p className="leading-[18px] mb-0">chắc chắn ra phần thuật toán xoay LR/RL,</p>
+                        <p className="leading-[18px]">cần nắm vững con trỏ node trung gian!”</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start pt-[16px] relative shrink-0 w-full" data-node-id="1:7461" data-name="Section - Auto-generated Learning Assets Grid:margin">
+            <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:7462" data-name="Section - Auto-generated Learning Assets Grid">
+              <div className="content-stretch flex items-center justify-between px-[4px] relative shrink-0 w-full" data-node-id="1:7463" data-name="Container">
+                <div className="content-stretch flex flex-col items-start pr-[39.33px] relative shrink-0" data-node-id="1:7464" data-name="Heading 3">
+                  <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7465">
+                    <p className="leading-[22px] mb-0">Bộ công cụ trích xuất tự</p>
+                    <p className="leading-[22px]">động</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start pr-[27.41px] relative shrink-0" data-node-id="1:7466" data-name="Container">
+                  <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7467">
+                    <p className="leading-[14px] mb-0">3 tài nguyên sẵn</p>
+                    <p className="leading-[14px]">sàng</p>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:7468" data-name="Container">
+                <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex items-center justify-between p-[12px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7469" data-name="Flashcards Asset">
+                  <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_10px_-2px_#2b66ff0d]" data-node-id="1:7470" data-name="Flashcards Asset:shadow" />
+                  <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1:7471" data-name="Container">
+                    <div className="content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/12,12px)] shrink-0 size-[44px]" data-node-id="1:7472" data-name="Overlay">
+                      <div className="absolute bg-[var(--chính\/mặc-định,#004cdc)] inset-0 opacity-10 rounded-[var(--bo-góc\/12,12px)]" data-node-id="52:6866" data-name="Nền" />
+                      <div className="h-[19.067px] relative shrink-0 w-[20.038px]" data-node-id="1:7473" data-name="Container">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer5} />
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7475" data-name="Container">
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7476" data-name="Heading 4">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic overflow-hidden relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="1:7477">
+                          <p className="leading-[18px]">Bộ 8 Flashcards xoay cây</p>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7478" data-name="Container">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] text-ellipsis whitespace-nowrap" data-node-id="1:7479">
+                          <p className="leading-[18px]">{`Ghi nhớ định nghĩa & hình ảnh xoay`}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start pl-[8px] relative shrink-0" data-node-id="1:7480" data-name="Button:margin">
+                    <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex flex-col items-center justify-center px-[12px] py-[8px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7481" data-name="Button">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--chính\/mặc-định,#004cdc)] text-center tracking-[0.12px] whitespace-nowrap" data-node-id="1:7482" style={{ fontVariationSettings: '"CTGR" 0, "wdth" 100' }}>
+                        <p className="leading-[16px]">Ôn tập ngay →</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex items-center justify-between p-[12px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7483" data-name="Quiz Asset">
+                  <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_10px_-2px_#2b66ff0d]" data-node-id="1:7484" data-name="Quiz Asset:shadow" />
+                  <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1:7485" data-name="Container">
+                    <div className="content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/12,12px)] shrink-0 size-[44px]" data-node-id="1:7486" data-name="Overlay">
+                      <div className="absolute bg-[var(--ai\/mặc-định,#712ae2)] inset-0 opacity-10 rounded-[var(--bo-góc\/12,12px)]" data-node-id="52:6865" data-name="Nền" />
+                      <div className="relative shrink-0 size-[20px]" data-node-id="1:7487" data-name="Container">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer6} />
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7489" data-name="Container">
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7490" data-name="Heading 4">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic overflow-hidden relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="1:7491">
+                          <p className="leading-[18px]">Trắc nghiệm 5 câu mô phỏng</p>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7492" data-name="Container">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] text-ellipsis whitespace-nowrap" data-node-id="1:7493">
+                          <p className="leading-[18px]">Chuẩn cấu trúc thi cuối kỳ UIT</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start pl-[8px] relative shrink-0" data-node-id="1:7494" data-name="Button:margin">
+                    <div className="bg-[var(--ai\/nền,#eaddff)] content-stretch flex flex-col items-center justify-center px-[12px] py-[8px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7495" data-name="Button">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--ai\/chữ-trên-nền,#25005a)] text-center tracking-[0.12px] whitespace-nowrap" data-node-id="1:7496">
+                        <p className="leading-[16px]">Làm test thử</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex items-center justify-between p-[12px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7497" data-name="Diagram Asset">
+                  <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_10px_-2px_#2b66ff0d]" data-node-id="1:7498" data-name="Diagram Asset:shadow" />
+                  <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1:7499" data-name="Container">
+                    <div className="content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/12,12px)] shrink-0 size-[44px]" data-node-id="1:7500" data-name="Overlay">
+                      <div className="absolute bg-[var(--hoàn-thành\/mặc-định,#00675e)] inset-0 opacity-10 rounded-[var(--bo-góc\/12,12px)]" data-node-id="52:6864" data-name="Nền" />
+                      <div className="h-[18px] relative shrink-0 w-[20px]" data-node-id="1:7501" data-name="Container">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer7} />
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7503" data-name="Container">
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7504" data-name="Heading 4">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7505">
+                          <p className="leading-[18px]">Sơ đồ thuật toán Cây AVL</p>
+                        </div>
+                      </div>
+                      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="1:7506" data-name="Container">
+                        <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] text-ellipsis whitespace-nowrap" data-node-id="1:7507">
+                          <p className="leading-[18px]">Sơ đồ trực quan định dạng PNG 4K</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start pl-[8px] relative shrink-0" data-node-id="1:7508" data-name="Button:margin">
+                    <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex flex-col items-center justify-center px-[12px] py-[8px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7509" data-name="Button">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/chính,#111c2d)] text-center tracking-[0.12px] whitespace-nowrap" data-node-id="1:7510">
+                        <p className="leading-[16px]">Xem sơ đồ</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start pt-[16px] relative shrink-0 w-full" data-node-id="1:7511" data-name="Live Synced Transcript Section:margin">
+            <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[12px] items-start p-[16px] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-full" data-node-id="1:7512" data-name="Live Synced Transcript Section">
+              <div className="absolute inset-0 rounded-[var(--bo-góc\/16,16px)] shadow-[0px_2px_12px_-2px_#2b66ff0f,0px_4px_16px_-1px_#1e293b0a]" data-node-id="1:7513" data-name="Live Synced Transcript Section:shadow" />
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:7514" data-name="Container">
+                <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7515" data-name="Container">
+                  <div className="h-[13.333px] relative shrink-0 w-[16.667px]" data-node-id="1:7516" data-name="Container">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer8} />
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7518" data-name="Heading 3">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7519">
+                      <p className="leading-[22px]">Lời thoại đồng bộ âm thanh</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7520" data-name="Container">
+                  <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7521">
+                    <p className="leading-[14px]">Chạm để nghe</p>
+                  </div>
+                </div>
+              </div>
+              <div className="bg-[var(--nền\/phụ-1,#f0f3ff)] content-stretch flex gap-[8px] items-center px-[12px] py-[8px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-full" data-node-id="1:7522" data-name="Transcript Search Input">
+                <div className="relative shrink-0 size-[15px]" data-node-id="1:7523" data-name="Container">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer9} />
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative" data-node-id="1:7525" data-name="Input">
+                  <div className="content-stretch flex flex-col items-start overflow-auto relative shrink-0 w-full" data-node-id="1:7526" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] w-full" data-node-id="1:7527">
+                      <p className="leading-[18px]">xoay kép</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start pl-[8px] pr-[16.59px] py-[2px] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="1:7528" data-name="Overlay">
+                  <div className="absolute bg-[var(--chính\/mặc-định,#004cdc)] inset-0 opacity-10 rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="52:6863" data-name="Nền" />
+                  <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chính\/mặc-định,#004cdc)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7529">
+                    <p className="leading-[14px] mb-0">2 kết</p>
+                    <p className="leading-[14px]">quả</p>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[8px] items-start pt-[4px] relative shrink-0 w-full" data-node-id="1:7530" data-name="Synced Speech Segments">
+                <div className="content-stretch flex flex-col gap-[4px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7531" data-name="Segment 1: Previous">
+                  <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:7532" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7533" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center leading-[0] relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7534">
+                        <p className="leading-[14px]">41:05</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7535" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7536">
+                        <p className="leading-[14px]">ThS. Tuấn Anh</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7537" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="1:7538">
+                      <p className="leading-[18px] mb-0">Như vậy với hai trường hợp xoay đơn LL và RR,</p>
+                      <p className="leading-[18px] mb-0">chúng ta chỉ cần một thao tác cập nhật con trỏ</p>
+                      <p className="leading-[18px]">duy nhất là cây sẽ tự cân bằng lại.</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch drop-shadow-[0px_1px_1px_#0000000d] flex flex-col gap-[4px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7539" data-name="Segment 2: Currently Active (Highlit with match)">
+                  <div className="absolute bg-[var(--nền\/chọn,#dce1ff)] inset-0 opacity-30 rounded-[var(--bo-góc\/12,12px)]" data-node-id="52:6862" data-name="Nền" />
+                  <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:7540" data-name="Container">
+                    <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7541" data-name="Container">
+                      <div className="bg-[var(--chính\/mặc-định,#004cdc)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[8px]" data-node-id="1:7542" data-name="Background" />
+                      <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7543" data-name="Container">
+                        <div className="[word-break:break-word] flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center leading-[0] relative shrink-0 text-[11px] text-[color:var(--chính\/mặc-định,#004cdc)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7544">
+                          <p className="leading-[14px]">42:15 • Khớp tìm kiếm</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7545" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chính\/mặc-định,#004cdc)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7546">
+                        <p className="leading-[14px]">Đang phát</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="h-[113.75px] relative shrink-0 w-full" data-node-id="1:7547" data-name="Container">
+                    <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] left-0 not-italic text-[14px] text-[color:var(--chữ\/chính,#111c2d)] top-[22.38px] whitespace-nowrap" data-node-id="1:7548">
+                      <p className="leading-[22.75px] mb-0">“Bây giờ các em chú ý kỹ lên bảng: khi gặp</p>
+                      <p className="leading-[22.75px]">{`trường hợp lệch dạng `}</p>
+                    </div>
+                    <div className="absolute bg-[var(--nền\/chọn,#dce1ff)] h-[18px] left-[149.14px] rounded-[var(--bo-góc\/8,8px)] top-[24.75px] w-[70.73px]" data-node-id="1:7549" data-name="Mark">
+                      <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] left-[4px] not-italic text-[14px] text-[color:var(--chữ\/chính,#111c2d)] top-[9px] whitespace-nowrap" data-node-id="1:7550">
+                        <p className="leading-[22.75px]">xoay kép</p>
+                      </div>
+                    </div>
+                    <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] left-[219.88px] not-italic text-[14px] text-[color:var(--chữ\/chính,#111c2d)] top-[33.75px] whitespace-nowrap" data-node-id="1:7551">
+                      <p className="leading-[22.75px]">{` LR hoặc`}</p>
+                    </div>
+                    <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] left-0 not-italic text-[14px] text-[color:var(--chữ\/chính,#111c2d)] top-[79.25px] whitespace-nowrap" data-node-id="1:7552">
+                      <p className="leading-[22.75px] mb-0">RL, chúng ta bắt buộc phải thực hiện 2 lần</p>
+                      <p className="leading-[22.75px] mb-0">xoay liên tiếp. Node cháu sẽ được đưa lên</p>
+                      <p className="leading-[22.75px]">làm node cha mới.”</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col gap-[4px] items-start p-[12px] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-full" data-node-id="1:7553" data-name="Segment 3: Upcoming">
+                  <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:7554" data-name="Container">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7555" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Roboto_Mono:Bold'] font-bold justify-center leading-[0] relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7556">
+                        <p className="leading-[14px]">43:40</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="1:7557" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/phụ,#434655)] tracking-[0.22px] whitespace-nowrap" data-node-id="1:7558">
+                        <p className="leading-[14px]">ThS. Tuấn Anh</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:7559" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="1:7560">
+                      <p className="leading-[18px] mb-0">Ai chưa hiểu rõ đoạn hoán đổi con trỏ cây con</p>
+                      <p className="leading-[18px] mb-0">bên phải thì giơ tay hỏi ngay nhé, phần này sẽ</p>
+                      <p className="leading-[18px]">có trong bài thi giữa kỳ tuần tới.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute backdrop-blur-[24px] bottom-0 content-stretch drop-shadow-[0px_-4px_10px_#0000000f] flex flex-col items-start left-0 pb-[28px] pt-[12px] px-[16px] right-0" data-node-id="1:7561" data-name="Sticky Bottom Quick Actions Dock">
+        <div className="absolute bg-[var(--nền\/thẻ,white)] inset-0 opacity-90" data-node-id="52:6861" data-name="Nền" />
+        <div className="gap-x-[8px] gap-y-[8px] grid grid-cols-[__minmax(0,1fr)_minmax(0,1.50fr)] grid-rows-[_43px] max-w-[448px] relative shrink-0 w-full" data-node-id="1:7562" data-name="Container">
+          <div className="bg-[var(--nền\/phụ-2,#e7eeff)] col-1 content-stretch flex gap-[6px] h-[42px] items-center justify-center justify-self-stretch p-[12px] relative rounded-[var(--bo-góc\/tròn,9999px)] row-1 self-center shrink-0" data-node-id="1:7563" data-name="Button">
+            <div className="relative shrink-0 size-[12px]" data-node-id="1:7564" data-name="Container">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer10} />
+            </div>
+            <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/chính,#111c2d)] text-center tracking-[0.12px] whitespace-nowrap" data-node-id="1:7566">
+              <p className="leading-[16px]">Xuất PDF / MD</p>
+            </div>
+          </div>
+          <div className="bg-[var(--chính\/mặc-định,#004cdc)] col-2 content-stretch drop-shadow-[0px_4px_8px_#004cdc59] flex gap-[8px] h-[43px] items-center justify-center justify-self-stretch px-[16px] py-[12px] relative rounded-[var(--bo-góc\/tròn,9999px)] row-1 self-center shrink-0" data-node-id="1:7567" data-name="Button">
+            <div className="relative shrink-0 size-[15.833px]" data-node-id="1:7568" data-name="Container">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer11} />
+            </div>
+            <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/trên-nền-màu,white)] text-center tracking-[0.12px] whitespace-nowrap" data-node-id="1:7570">
+              <p className="leading-[16px]">Hỏi UniBot sâu hơn</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute backdrop-blur-[24px] content-stretch drop-shadow-[0px_1px_4px_#0000000a] flex flex-col items-start left-0 top-0 w-[390px]" data-node-id="1:7571" data-name="Header">
+        <div className="absolute bg-[var(--nền\/màn,#f9f9ff)] inset-0 opacity-80" data-node-id="52:6860" data-name="Nền" />
+        <div className="content-stretch flex h-[64px] items-center justify-between px-[16px] relative shrink-0 w-full" data-node-id="1:7572" data-name="Container">
+          <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7573" data-name="Container">
+            <div className="content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[44px]" data-node-id="1:7574" data-name="Button - Quay lại">
+              <div className="h-[18.333px] relative shrink-0 w-[10.794px]" data-node-id="1:7575" data-name="Container">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer12} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0" data-node-id="1:7577" data-name="Heading 1">
+              <div className="[word-break:break-word] flex flex-col font-['Be_Vietnam_Pro:SemiBold'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="1:7578">
+                <p className="leading-[22px]">Tóm tắt bài giảng AI</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="1:7579" data-name="Container">
+            <div className="content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[44px]" data-node-id="1:7580" data-name="Button - Hành động thao tác">
+              <div className="h-[14.667px] relative shrink-0 w-[3.667px]" data-node-id="1:7581" data-name="Container">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer13} />
+              </div>
+            </div>
+            <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex items-center justify-center relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[32px]" data-node-id="1:7583" data-name="Background">
+              <div className="relative shrink-0 size-[12px]" data-node-id="1:7584" data-name="Container">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer14} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Bóng/Thẻ: Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 1), radius: 3, spread: 0); Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 4), radius: 12, spread: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,202 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/36660467-9ccc-41b7-a51f-464692778d5c";
+const imgCheckLg = `${assetPathPrefix}/ae9f026a0de2d57b.svg`;
+const imgSearch = `${assetPathPrefix}/ef34e8191631bb91.svg`;
+const imgXCircleFill = `${assetPathPrefix}/20ac0c4ff4384d72.svg`;
+const imgFileEarmarkPdf = `${assetPathPrefix}/77194b71f396d1bf.svg`;
+const imgFileEarmarkSlides = `${assetPathPrefix}/43d74abe4ca64649.svg`;
+const imgBiuTng = `${assetPathPrefix}/205c7476fa7a493f.svg`;
+
+type BLcProps = {
+  className?: string;
+  hinSDm?: boolean;
+  nhan?: string;
+  sDm?: string;
+  trngThai?: "Mặc định" | "Đang chọn";
+};
+
+function BLc({ className, hinSDm = true, nhan = "Tất cả", sDm = "10", trngThai = "Mặc định" }: BLcProps) {
+  const isDangChn = trngThai === "Đang chọn";
+  const isMcDnh = trngThai === "Mặc định";
+  return (
+    <div className={className || `${String.raw`content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center justify-center px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/tròn,9999px)] `}${isDangChn ? String.raw`bg-[var(--nền\/chọn,#dce1ff)]` : String.raw`[word-break:break-word] bg-[var(--nền\/thẻ,white)] leading-[16px] not-italic text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap`}`} id={isDangChn ? "node-41_1738" : "node-41_1735"}>
+      {isMcDnh && (
+        <p className="font-['Be_Vietnam_Pro:SemiBold'] relative shrink-0" data-node-id="41:1736">
+          {nhan}
+        </p>
+      )}
+      {isMcDnh && hinSDm && (
+        <p className="font-['Be_Vietnam_Pro:Regular'] relative shrink-0" data-node-id="41:1737">
+          {sDm}
+        </p>
+      )}
+      {isDangChn && (
+        <>
+          <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="55:7572" data-name="Dấu chọn">
+            <div className="absolute left-0 size-[16px] top-0" data-node-id="55:7600" data-name="check-lg">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckLg} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chính\/chữ-trên-nền-chọn,#00164e)] whitespace-nowrap" data-node-id="41:1739">
+            {nhan}
+          </p>
+        </>
+      )}
+      {isDangChn && hinSDm && (
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chính\/chữ-trên-nền-chọn,#00164e)] whitespace-nowrap" data-node-id="41:1740">
+          {sDm}
+        </p>
+      )}
+    </div>
+  );
+}
+
+type OTimKimProps = {
+  className?: string;
+  cauTim?: string;
+  hinNutXoa?: boolean;
+};
+
+function OTimKim({ className, cauTim = "làm sao để cây nhị phân không bị lệch", hinNutXoa = true }: OTimKimProps) {
+  return (
+    <div className={className || "bg-[var(--nền\\/thẻ,white)] border border-[var(--viền\\/điều-khiển,#737687)] border-solid content-stretch flex gap-[var(--khoảng-cách\\/8,8px)] h-[48px] items-center pl-[var(--khoảng-cách\\/16,16px)] relative rounded-[var(--bo-góc\\/tròn,9999px)] w-[358px]"} data-node-id="49:2532" data-name="Ô tìm kiếm">
+      <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[20px]" data-node-id="49:2533" data-name="Biểu tượng tìm">
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2536" data-name="search">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSearch} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:Regular'] leading-[20px] min-w-px not-italic overflow-hidden relative text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="49:2534">
+        {cauTim}
+      </p>
+      {hinNutXoa && (
+        <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[48px]" data-node-id="49:2535" data-name="Nút xóa chữ">
+          <div className="relative shrink-0 size-[20px]" data-node-id="49:2538" data-name="x-circle-fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgXCircleFill} />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function Component49KtQuTimKimTriThc() {
+  return (
+    <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col gap-[12px] items-center pb-[24px] pt-[80px] relative size-full" data-node-id="52:178" data-name="49. Kết quả tìm kiếm tri thức">
+      <OTimKim className="bg-[var(--nền\/thẻ,white)] border border-[var(--viền\/điều-khiển,#737687)] border-solid content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[48px] items-center pl-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-[358px]" />
+      <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[48px] items-center overflow-clip pl-[var(--khoảng-cách\/16,16px)] relative shrink-0 w-[390px]" data-node-id="52:187" data-name="Bộ lọc môn và loại tệp">
+        <BLc className="bg-[var(--nền\/chọn,#dce1ff)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center justify-center px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" sDm="3" trngThai="Đang chọn" />
+        <BLc className="[word-break:break-word] bg-[var(--nền\/thẻ,white)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center justify-center leading-[16px] not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" nhan="Cấu trúc dữ liệu" sDm="3" />
+        <BLc className="[word-break:break-word] bg-[var(--nền\/thẻ,white)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center justify-center leading-[16px] not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" nhan="PDF" sDm="2" />
+        <BLc className="[word-break:break-word] bg-[var(--nền\/thẻ,white)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center justify-center leading-[16px] not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" nhan="Slide" sDm="1" />
+      </div>
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-[358px]" data-node-id="52:200">{`3 kết quả cho "làm sao để cây nhị phân không bị lệch"`}</p>
+      <div className="content-stretch flex flex-col gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip relative shrink-0 w-[358px]" data-node-id="52:201" data-name="Danh sách kết quả">
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex gap-[var(--khoảng-cách\/12,12px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" data-node-id="52:224" data-name="Kết quả 1">
+          <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/8,8px)] shrink-0 size-[48px]" data-node-id="I52:224;49:2439" data-name="Ô loại tệp">
+            <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I52:224;49:2440" data-name="Biểu tượng PDF">
+              <div className="absolute left-0 size-[24px] top-0" data-node-id="I52:224;49:2520" data-name="file-earmark-pdf">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFileEarmarkPdf} />
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--khoảng-cách\/4,4px)] items-start min-w-px not-italic overflow-clip relative" data-node-id="I52:224;49:2444" data-name="Văn bản">
+            <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="I52:224;49:2445" data-name="Hàng tên">
+              <p className="flex-[1_0_0] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-px overflow-hidden relative text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis" data-node-id="I52:224;49:2446">
+                CTDL_Chuong5_Cay_AVL.pdf
+              </p>
+              <p className="font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)]" data-node-id="I52:224;49:2447">
+                tr. 12
+              </p>
+            </div>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="I52:224;49:2448">
+              Cấu trúc dữ liệu và giải thuật
+            </p>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[0] overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis w-full" data-node-id="I52:224;49:2449">
+              <span className="leading-[18px]">{`Cây AVL giữ `}</span>
+              <span className="font-['Be_Vietnam_Pro:Bold'] leading-[18px]">hệ số cân bằng</span>
+              <span className="leading-[18px]">{` của mỗi nút ở mức −1, 0 hoặc 1, nhờ vậy cây không lệch về một phía.`}</span>
+            </p>
+          </div>
+        </div>
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex gap-[var(--khoảng-cách\/12,12px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" data-node-id="52:240" data-name="Kết quả 2">
+          <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/8,8px)] shrink-0 size-[48px]" data-node-id="I52:240;49:2439" data-name="Ô loại tệp">
+            <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I52:240;49:2442" data-name="Biểu tượng slide">
+              <div className="absolute left-0 size-[24px] top-0" data-node-id="I52:240;49:2523" data-name="file-earmark-slides">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFileEarmarkSlides} />
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--khoảng-cách\/4,4px)] items-start min-w-px not-italic overflow-clip relative" data-node-id="I52:240;49:2444" data-name="Văn bản">
+            <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="I52:240;49:2445" data-name="Hàng tên">
+              <p className="flex-[1_0_0] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-px overflow-hidden relative text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis" data-node-id="I52:240;49:2446">
+                Slide_Tuan6_Phep_xoay.pptx
+              </p>
+              <p className="font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)]" data-node-id="I52:240;49:2447">
+                tr. 8
+              </p>
+            </div>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="I52:240;49:2448">
+              Cấu trúc dữ liệu và giải thuật
+            </p>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[0] overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis w-full" data-node-id="I52:240;49:2449">
+              <span className="leading-[18px]">{`Khi một nút mất cân bằng, dùng `}</span>
+              <span className="font-['Be_Vietnam_Pro:Bold'] leading-[18px]">phép xoay</span>
+              <span className="leading-[18px]">{` đơn hoặc xoay kép để đưa cây về trạng thái cân bằng.`}</span>
+            </p>
+          </div>
+        </div>
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex gap-[var(--khoảng-cách\/12,12px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" data-node-id="52:256" data-name="Kết quả 3">
+          <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/8,8px)] shrink-0 size-[48px]" data-node-id="I52:256;49:2439" data-name="Ô loại tệp">
+            <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I52:256;49:2440" data-name="Biểu tượng PDF">
+              <div className="absolute left-0 size-[24px] top-0" data-node-id="I52:256;49:2520" data-name="file-earmark-pdf">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFileEarmarkPdf} />
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--khoảng-cách\/4,4px)] items-start min-w-px not-italic overflow-clip relative" data-node-id="I52:256;49:2444" data-name="Văn bản">
+            <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="I52:256;49:2445" data-name="Hàng tên">
+              <p className="flex-[1_0_0] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-px overflow-hidden relative text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis" data-node-id="I52:256;49:2446">
+                On_tap_giua_ky_CTDL.pdf
+              </p>
+              <p className="font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)]" data-node-id="I52:256;49:2447">
+                tr. 3
+              </p>
+            </div>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="I52:256;49:2448">
+              Cấu trúc dữ liệu và giải thuật
+            </p>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[0] overflow-hidden relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis w-full" data-node-id="I52:256;49:2449">
+              <span className="font-['Be_Vietnam_Pro:Bold'] leading-[18px]">Chiều cao của cây</span>
+              <span className="leading-[18px]">{` AVL có n nút luôn ở mức O(log n), nên thao tác tìm kiếm vẫn nhanh.`}</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[64px] items-center left-0 px-[var(--khoảng-cách\/16,16px)] top-0 w-[390px]" data-node-id="52:202" data-name="Thanh tiêu đề">
+        <div className="absolute bg-[var(--nền\/màn,#f9f9ff)] inset-0 opacity-80" data-node-id="I52:202;41:1780" data-name="Nền" />
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 size-[40px]" data-node-id="I52:202;41:1781" data-name="Nút quay lại">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I52:202;41:1782" data-name="Biểu tượng">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng} />
+          </div>
+        </div>
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:SemiBold'] leading-[24px] min-w-px not-italic overflow-hidden relative text-[18px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="I52:202;41:1789">
+          Kết quả tìm kiếm tri thức
+        </p>
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 size-[40px]" data-node-id="I52:202;41:1790" data-name="Nhóm nút" />
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Nội dung: Font(family: "Be Vietnam Pro", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0), Nhãn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 0), Nhãn/Thường: Font(family: "Be Vietnam Pro", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0), Nội dung nhỏ: Font(family: "Be Vietnam Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Tiêu đề thẻ: Font(family: "Be Vietnam Pro", style: Bold, size: 14, weight: 700, lineHeight: 20, letterSpacing: 0), Bóng/Thẻ: Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 1), radius: 3, spread: 0); Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 4), radius: 12, spread: 0), Tiêu đề màn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

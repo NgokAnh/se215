@@ -1,0 +1,154 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/d33d180d-fdb5-4d86-b82c-8c6eaadb0546";
+const imgBiuTng = `${assetPathPrefix}/3d9c6c0a01b63ca7.svg`;
+const imgGeoAlt = `${assetPathPrefix}/2c2701d1fa29f3f4.svg`;
+const imgBiuTngChuong = `${assetPathPrefix}/87d55fe7b0fda8de.svg`;
+const imgBiuTngM = `${assetPathPrefix}/40128a584f0be2b0.svg`;
+const imgCalendarCheck = `${assetPathPrefix}/55f63afed7c7549e.svg`;
+const imgBiuTng1 = `${assetPathPrefix}/205c7476fa7a493f.svg`;
+
+type NutProps = {
+  className?: string;
+  hinBiuTng?: boolean;
+  loi?: "Nguy hiểm";
+  nhan?: string;
+};
+
+function Nut({ className, hinBiuTng = false, loi = "Nguy hiểm", nhan = "Tiếp tục" }: NutProps) {
+  return (
+    <div className={className || "content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\\/24,24px)] relative rounded-[var(--bo-góc\\/tròn,9999px)]"} data-node-id="41:1708">
+      {hinBiuTng && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2390" data-name="Biểu tượng">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng} />
+        </div>
+      )}
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--lỗi\/mặc-định,#ba1a1a)] whitespace-nowrap" data-node-id="41:1709">
+        {nhan}
+      </p>
+    </div>
+  );
+}
+
+type ThHotDngProps = {
+  className?: string;
+  chDaDim?: string;
+  chNhc?: string;
+  hinDongLch?: boolean;
+  hinDongNhc?: boolean;
+  hinHyDangKy?: boolean;
+  tenHotDng?: string;
+  thiGian?: string;
+};
+
+function ThHotDng({ className, chDaDim = "Phòng A105 · UIT", chNhc = "Nhắc trước 1 ngày", hinDongLch = true, hinDongNhc = true, hinHyDangKy = true, tenHotDng = "Workshop Flutter cho người mới (GDSC UIT)", thiGian = "Thứ 7, 25 tháng 10 · 08:30–11:30" }: ThHotDngProps) {
+  return (
+    <div className={className || "bg-[var(--nền\\/thẻ,white)] content-stretch flex items-start overflow-clip relative rounded-[var(--bo-góc\\/16,16px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] w-[358px]"} data-node-id="49:2471" data-name="Thẻ hoạt động">
+      <div className="bg-[var(--chính\/mặc-định,#004cdc)] relative self-stretch shrink-0 w-[4px]" data-node-id="49:2472" data-name="Dải loại" />
+      <div className="content-stretch flex flex-[1_0_0] flex-col gap-[var(--khoảng-cách\/4,4px)] items-start min-w-px overflow-clip pb-[var(--khoảng-cách\/8,8px)] pt-[var(--khoảng-cách\/16,16px)] px-[var(--khoảng-cách\/16,16px)] relative" data-node-id="49:2473" data-name="Nội dung">
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] min-w-full not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] w-[min-content]" data-node-id="49:2474">
+          {thiGian}
+        </p>
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-full not-italic overflow-hidden relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis w-[min-content]" data-node-id="49:2475">
+          {tenHotDng}
+        </p>
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center overflow-clip relative shrink-0" data-node-id="49:2476" data-name="Địa điểm">
+          <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="49:2477" data-name="Biểu tượng địa điểm">
+            <div className="absolute left-0 size-[16px] top-0" data-node-id="49:2526" data-name="geo-alt">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGeoAlt} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" data-node-id="49:2479">
+            {chDaDim}
+          </p>
+        </div>
+        {hinDongNhc && (
+          <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[48px] items-center overflow-clip relative shrink-0 w-full" data-node-id="49:2480" data-name="Dòng nhắc">
+            <div className="relative shrink-0 size-[16px]" data-node-id="49:2481" data-name="Biểu tượng chuông">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTngChuong} />
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:SemiBold'] leading-[18px] min-w-px not-italic relative text-[13px] text-[color:var(--chính\/mặc-định,#004cdc)]" data-node-id="49:2483">
+              {chNhc}
+            </p>
+            <div className="relative shrink-0 size-[20px]" data-node-id="49:2484" data-name="Biểu tượng mở">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTngM} />
+            </div>
+          </div>
+        )}
+        {hinDongLch && (
+          <div className="content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center overflow-clip relative shrink-0" data-node-id="49:2486" data-name="Dòng lịch">
+            <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="49:2487" data-name="Biểu tượng lịch">
+              <div className="absolute left-0 size-[16px] top-0" data-node-id="49:2529" data-name="calendar-check">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCalendarCheck} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" data-node-id="49:2489">
+              Có trong lịch và trang Hôm nay
+            </p>
+          </div>
+        )}
+        {hinHyDangKy && <Nut className="content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" nhan="Hủy đăng ký" />}
+      </div>
+    </div>
+  );
+}
+
+type TabVienThucProps = {
+  className?: string;
+  sTab?: "2 tab";
+  tab1?: string;
+  tab2?: string;
+};
+
+function TabVienThuc({ className, sTab = "2 tab", tab1 = "Tuần", tab2 = "Tháng" }: TabVienThucProps) {
+  return (
+    <div className={className || "bg-[var(--nền\\/phụ-1,#f0f3ff)] content-stretch flex h-[44px] items-start p-[var(--khoảng-cách\\/4,4px)] relative rounded-[var(--bo-góc\\/tròn,9999px)] w-[358px]"} data-node-id="41:1749">
+      <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="41:1750" data-name="Tab 1">
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/trên-nền-màu,white)] whitespace-nowrap" data-node-id="41:1751">
+          {tab1}
+        </p>
+      </div>
+      <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="41:1752" data-name="Tab 2">
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/phụ,#434655)] whitespace-nowrap" data-node-id="41:1753">
+          {tab2}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+export default function Component52HotDngDaDangKy() {
+  return (
+    <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col gap-[20px] items-center pb-[24px] pt-[80px] relative size-full" data-node-id="52:648" data-name="52. Hoạt động đã đăng ký">
+      <TabVienThuc className="bg-[var(--nền\/phụ-1,#f0f3ff)] content-stretch flex h-[44px] items-start p-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-[358px]" tab1="Sắp tới" tab2="Đã qua" />
+      <div className="content-stretch flex flex-col gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip relative shrink-0 w-[358px]" data-node-id="52:656" data-name="Danh sách hoạt động">
+        <ThHotDng className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-start overflow-clip relative rounded-[var(--bo-góc\/16,16px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 w-[358px]" />
+        <ThHotDng chDaDim="Hội trường E · UIT" chNhc="Nhắc trước 1 giờ" className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-start overflow-clip relative rounded-[var(--bo-góc\/16,16px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 w-[358px]" tenHotDng="Tọa đàm định hướng thực tập" thiGian="Thứ 3, 28 tháng 10 · 14:00–16:00" />
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[64px] items-center left-0 px-[var(--khoảng-cách\/16,16px)] top-0 w-[390px]" data-node-id="52:711" data-name="Thanh tiêu đề">
+        <div className="absolute bg-[var(--nền\/màn,#f9f9ff)] inset-0 opacity-80" data-node-id="I52:711;41:1780" data-name="Nền" />
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 size-[40px]" data-node-id="I52:711;41:1781" data-name="Nút quay lại">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I52:711;41:1782" data-name="Biểu tượng">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng1} />
+          </div>
+        </div>
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:SemiBold'] leading-[24px] min-w-px not-italic overflow-hidden relative text-[18px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="I52:711;41:1789">
+          Hoạt động đã đăng ký
+        </p>
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 size-[40px]" data-node-id="I52:711;41:1790" data-name="Nhóm nút" />
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Nút: Font(family: "Be Vietnam Pro", style: SemiBold, size: 14, weight: 600, lineHeight: 20, letterSpacing: 0), Nhãn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 0), Tiêu đề thẻ: Font(family: "Be Vietnam Pro", style: Bold, size: 14, weight: 700, lineHeight: 20, letterSpacing: 0), Nhãn/Thường: Font(family: "Be Vietnam Pro", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0), Nội dung nhỏ/Liên kết: Font(family: "Be Vietnam Pro", style: SemiBold, size: 13, weight: 600, lineHeight: 18, letterSpacing: 0), Bóng/Thẻ: Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 1), radius: 3, spread: 0); Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 4), radius: 12, spread: 0), Tiêu đề màn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

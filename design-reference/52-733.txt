@@ -1,0 +1,150 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/5d03b211-f820-41de-a326-fba6c66c06fd";
+const imgBiuTng = `${assetPathPrefix}/fdd7f766bb634292.svg`;
+const imgBiuTng1 = `${assetPathPrefix}/5d676fac9fe962f6.svg`;
+const imgBiuTng2 = `${assetPathPrefix}/6da3a4a2f9532fc1.svg`;
+const imgBiuTng3 = `${assetPathPrefix}/0a9d409fc16cc9b4.svg`;
+const imgBiuTngDinThoi = `${assetPathPrefix}/be4e7d64d0f44f06.svg`;
+const imgBiuTng4 = `${assetPathPrefix}/205c7476fa7a493f.svg`;
+
+type NutProps = {
+  className?: string;
+  hinBiuTng?: boolean;
+  loi?: "Chính" | "Phụ";
+  nhan?: string;
+};
+
+function Nut({ className, hinBiuTng = false, loi = "Chính", nhan = "Tiếp tục" }: NutProps) {
+  const isChinh = loi === "Chính";
+  const isPh = loi === "Phụ";
+  return (
+    <div className={className || `${String.raw`content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] `}${isPh ? String.raw`bg-[var(--nền\/phụ-2,#e7eeff)]` : String.raw`bg-[var(--chính\/mặc-định,#004cdc)]`}`} id={isPh ? "node-41_1706" : "node-41_1704"}>
+      {isChinh && hinBiuTng && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2386" data-name="Biểu tượng">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng} />
+        </div>
+      )}
+      {isChinh && (
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/trên-nền-màu,white)] whitespace-nowrap" data-node-id="41:1705">
+          {nhan}
+        </p>
+      )}
+      {isPh && hinBiuTng && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2388" data-name="Biểu tượng">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng1} />
+        </div>
+      )}
+      {isPh && (
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chính\/mặc-định,#004cdc)] whitespace-nowrap" data-node-id="41:1707">
+          {nhan}
+        </p>
+      )}
+    </div>
+  );
+}
+
+type NhanTrngThaiProps = {
+  className?: string;
+  loi?: "Khẩn cấp" | "Dữ liệu mẫu";
+};
+
+function NhanTrngThai({ className, loi = "Dữ liệu mẫu" }: NhanTrngThaiProps) {
+  const isKhnCp = loi === "Khẩn cấp";
+  return (
+    <div className={className || `${String.raw`content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center px-[var(--khoảng-cách\/8,8px)] py-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/8,8px)] `}${isKhnCp ? String.raw`bg-[var(--lỗi\/nền,#ffdad6)]` : String.raw`bg-[var(--nền\/phụ-2,#e7eeff)]`}`} id={isKhnCp ? "node-49_2373" : "node-49_2379"}>
+      <div className="relative shrink-0 size-[16px]" id={isKhnCp ? "node-49_2374" : "node-49_2380"} data-name="Biểu tượng">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={isKhnCp ? imgBiuTng3 : imgBiuTng2} />
+      </div>
+      <p className={`[word-break:break-word] font-["Be_Vietnam_Pro:SemiBold"] leading-[16px] not-italic relative shrink-0 text-[11px] whitespace-nowrap ${isKhnCp ? String.raw`text-[color:var(--lỗi\/chữ-trên-nền,#93000a)]` : String.raw`text-[color:var(--chữ\/phụ,#434655)]`}`} id={isKhnCp ? "node-49_2377" : "node-49_2383"}>
+        {isKhnCp ? "Khẩn cấp" : "Dữ liệu mẫu"}
+      </p>
+    </div>
+  );
+}
+
+type ThNgunProps = {
+  className?: string;
+  chSDinThoi?: string;
+  giVaCpNht?: string;
+  hinGiEmail?: boolean;
+  moT?: string;
+  tenDnV?: string;
+};
+
+function ThNgun({ className, chSDinThoi = "0000 000 000", giVaCpNht = "T2 đến CN · Cập nhật 01/10", hinGiEmail = true, moT = "Gặp trực tiếp tại Phòng A.108 · UIT", tenDnV = "Phòng tư vấn tâm lý sinh viên" }: ThNgunProps) {
+  return (
+    <div className={className || "bg-[var(--nền\\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[var(--khoảng-cách\\/8,8px)] items-start p-[var(--khoảng-cách\\/16,16px)] relative rounded-[var(--bo-góc\\/16,16px)] w-[358px]"} data-node-id="49:2494" data-name="Thẻ nguồn">
+      <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="49:2495" data-name="Hàng đầu">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-px not-italic relative text-[14px] text-[color:var(--chữ\/chính,#111c2d)]" data-node-id="49:2496">
+          {tenDnV}
+        </p>
+        <NhanTrngThai className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center px-[var(--khoảng-cách\/8,8px)] py-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0" />
+      </div>
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] min-w-full not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-[min-content]" data-node-id="49:2501">
+        {moT}
+      </p>
+      <div className="content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center overflow-clip relative shrink-0" data-node-id="49:2502" data-name="Số điện thoại">
+        <div className="relative shrink-0 size-[16px]" data-node-id="49:2503" data-name="Biểu tượng điện thoại">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTngDinThoi} />
+        </div>
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="49:2505">
+          {chSDinThoi}
+        </p>
+      </div>
+      <div className="content-stretch flex gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="49:2506" data-name="Hàng liên hệ">
+        <Nut className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex flex-[1_0_0] gap-[8px] h-[48px] items-center justify-center min-w-px px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)]" hinBiuTng loi="Phụ" nhan="Gọi" />
+        {hinGiEmail && <Nut className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex flex-[1_0_0] gap-[8px] h-[48px] items-center justify-center min-w-px px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)]" loi="Phụ" nhan="Gửi email" />}
+      </div>
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] min-w-full not-italic relative shrink-0 text-[11px] text-[color:var(--chữ\/mờ,#686b7c)] w-[min-content]" data-node-id="49:2515">
+        {giVaCpNht}
+      </p>
+    </div>
+  );
+}
+
+export default function Component53TaiNguyenHTr() {
+  return (
+    <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col gap-[20px] items-center pb-[24px] pt-[80px] relative size-full" data-node-id="52:733" data-name="53. Tài nguyên hỗ trợ">
+      <div className="bg-[var(--lỗi\/nền,#ffdad6)] content-stretch flex flex-col gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" data-node-id="52:734" data-name="Thông tin khẩn cấp">
+        <NhanTrngThai className="bg-[var(--lỗi\/nền,#ffdad6)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center px-[var(--khoảng-cách\/8,8px)] py-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0" loi="Khẩn cấp" />
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Bold'] leading-[20px] min-w-full not-italic relative shrink-0 text-[14px] text-[color:var(--lỗi\/chữ-trên-nền,#93000a)] w-[min-content]" data-node-id="52:739">
+          Bạn hoặc người bên cạnh đang gặp nguy hiểm? Gọi ngay.
+        </p>
+        <Nut className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-full" hinBiuTng nhan="Gọi 115" />
+      </div>
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] not-italic relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-[358px]" data-node-id="52:744">
+        UniVerse chỉ giới thiệu nơi hỗ trợ, không thay cho tư vấn y tế hay tâm lý.
+      </p>
+      <div className="content-stretch flex flex-col gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip relative shrink-0 w-[358px]" data-node-id="52:745" data-name="Danh sách nguồn hỗ trợ">
+        <ThNgun className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[var(--khoảng-cách\/8,8px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" />
+        <ThNgun className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[var(--khoảng-cách\/8,8px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" giVaCpNht="T2 đến T6 · Cập nhật 01/10" hinGiEmail={false} moT="Khám và sơ cứu cho sinh viên trong trường" tenDnV="Trạm y tế sinh viên" />
+        <ThNgun className="bg-[var(--nền\/thẻ,white)] content-stretch drop-shadow-[0px_4px_6px_#111c2d0f,0px_1px_1.5px_#111c2d0f] flex flex-col gap-[var(--khoảng-cách\/8,8px)] items-start p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" giVaCpNht="Cả tuần · Cập nhật 01/10" hinGiEmail={false} moT="Tư vấn qua điện thoại" tenDnV="Đường dây tư vấn tâm lý" />
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[64px] items-center left-0 px-[var(--khoảng-cách\/16,16px)] top-0 w-[390px]" data-node-id="52:812" data-name="Thanh tiêu đề">
+        <div className="absolute bg-[var(--nền\/màn,#f9f9ff)] inset-0 opacity-80" data-node-id="I52:812;41:1780" data-name="Nền" />
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 size-[40px]" data-node-id="I52:812;41:1781" data-name="Nút quay lại">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I52:812;41:1782" data-name="Biểu tượng">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng4} />
+          </div>
+        </div>
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:SemiBold'] leading-[24px] min-w-px not-italic overflow-hidden relative text-[18px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="I52:812;41:1789">
+          Tài nguyên hỗ trợ
+        </p>
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 size-[40px]" data-node-id="I52:812;41:1790" data-name="Nhóm nút" />
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Chú thích: Font(family: "Be Vietnam Pro", style: SemiBold, size: 11, weight: 600, lineHeight: 16, letterSpacing: 0), Tiêu đề thẻ: Font(family: "Be Vietnam Pro", style: Bold, size: 14, weight: 700, lineHeight: 20, letterSpacing: 0), Nút: Font(family: "Be Vietnam Pro", style: SemiBold, size: 14, weight: 600, lineHeight: 20, letterSpacing: 0), Nội dung nhỏ: Font(family: "Be Vietnam Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Bóng/Thẻ: Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 1), radius: 3, spread: 0); Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 4), radius: 12, spread: 0), Tiêu đề màn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

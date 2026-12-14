@@ -1,0 +1,227 @@
+[
+  {
+    "id": "1:2",
+    "name": "06. Trợ lý AI - Màn hình bắt đầu",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:66",
+    "name": "05. Trang chủ &quot;Hôm nay&quot;",
+    "implementationStatus": "updated-primary-screen; visual-review-in-progress"
+  },
+  {
+    "id": "1:208",
+    "name": "01. Chào mừng / Splash (Style mới)",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:293",
+    "name": "12. Lịch học và Lịch thi",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:466",
+    "name": "33. Định hướng nghề nghiệp",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:611",
+    "name": "11. Công cụ học tập &amp; Tài liệu",
+    "implementationStatus": "updated-primary-screen; visual-review-in-progress"
+  },
+  {
+    "id": "1:836",
+    "name": "07. Trò chuyện với AI (Chat &amp; Tóm tắt)",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:1023",
+    "name": "25. Sự kiện &amp; Cộng đồng",
+    "implementationStatus": "updated-primary-screen; visual-review-in-progress"
+  },
+  {
+    "id": "1:1188",
+    "name": "45. Hồ sơ cá nhân",
+    "implementationStatus": "updated-primary-screen; visual-review-in-progress"
+  },
+  {
+    "id": "1:1419",
+    "name": "16. Thư viện tài liệu",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:1652",
+    "name": "23. Flashcard ôn tập",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:1765",
+    "name": "21. Tạo &amp; Làm bài Quiz",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:1877",
+    "name": "02. Onboarding",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:1968",
+    "name": "04. Thiết lập hồ sơ ban đầu",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:2129",
+    "name": "10. Trung tâm thông báo",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:2412",
+    "name": "03. Đăng nhập / Tạo tài khoản",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:2538",
+    "name": "32. Tìm bạn cùng tiến Study Match",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:2841",
+    "name": "28. Check-in QR hoạt động",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:3055",
+    "name": "29. Danh sách CLB",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:3363",
+    "name": "26. Chi tiết sự kiện",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:3660",
+    "name": "35. Hồ sơ kỹ năng &amp; Năng lực",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:4037",
+    "name": "36. Phân tích khoảng cách kỹ năng",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:4415",
+    "name": "34. Thiết lập mục tiêu nghề nghiệp",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:4676",
+    "name": "46. Cài đặt ứng dụng &amp; Cá nhân hóa",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:5039",
+    "name": "38. Portfolio &amp; Dự án sinh viên",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:5373",
+    "name": "39. Trung tâm Well-being",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:5685",
+    "name": "40. Nhật ký cảm xúc &amp; Check-in tâm trạng",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:5914",
+    "name": "47. Quyền riêng tư &amp; Bảo mật dữ liệu",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:6182",
+    "name": "14. Nhiệm vụ học tập &amp; Deadline",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:6486",
+    "name": "13. Chi tiết môn học",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:6781",
+    "name": "18. Ghi chú thông minh &amp; Trích xuất AI",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:7018",
+    "name": "17. Đọc tài liệu &amp; Highlight AI",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:7270",
+    "name": "09. Tóm tắt &amp; Trích xuất bài giảng",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:7798",
+    "name": "15. Tiến độ môn học &amp; Điểm số chi tiết",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:8086",
+    "name": "22. Kết quả Quiz &amp; Phân tích đáp án sai",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:8431",
+    "name": "24. Thống kê ôn tập &amp; Chuỗi học tập",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:17897",
+    "name": "31. Diễn đàn sinh viên (Campus Forum)",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "1:18715",
+    "name": "37. Lộ trình phát triển kỹ năng",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "2:2",
+    "name": "41. Chi tiết dự án trong Portfolio",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "2:1508",
+    "name": "48. Trợ giúp &amp; Báo cáo sự cố",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "52:178",
+    "name": "49. Kết quả tìm kiếm tri thức",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "52:272",
+    "name": "50. Kế hoạch ôn tập",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "52:443",
+    "name": "51. Kế hoạch trong ngày",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "52:648",
+    "name": "52. Hoạt động đã đăng ký",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  },
+  {
+    "id": "52:733",
+    "name": "53. Tài nguyên hỗ trợ",
+    "implementationStatus": "reference-retrieved; implementation-pending"
+  }
+]

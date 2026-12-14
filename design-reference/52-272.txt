@@ -1,0 +1,286 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/0afc1529-a1de-4b79-99e3-6176c880cd9d";
+const imgTrngThaiBt = `${assetPathPrefix}/72e701b2673bbd42.svg`;
+const imgBiuTng = `${assetPathPrefix}/fdd7f766bb634292.svg`;
+const imgBiuTng1 = `${assetPathPrefix}/5d676fac9fe962f6.svg`;
+const imgCheckCircleFill = `${assetPathPrefix}/993962fdc2217131.svg`;
+const imgXLg = `${assetPathPrefix}/5fd41a590f47ca7c.svg`;
+const imgBiuTng2 = `${assetPathPrefix}/14a72cfb72717c54.svg`;
+const imgBiuTngCnhBao = `${assetPathPrefix}/00277e104029bee2.svg`;
+const imgBell = `${assetPathPrefix}/7eeb773fcfcdf2ea.svg`;
+const imgBiuTng3 = `${assetPathPrefix}/205c7476fa7a493f.svg`;
+
+type CongTcProps = {
+  className?: string;
+  trngThai?: "Bật";
+};
+
+function CongTc({ className, trngThai = "Bật" }: CongTcProps) {
+  return (
+    <div className={className || "h-[32px] relative w-[52px]"} data-node-id="49:2584">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgTrngThaiBt} />
+    </div>
+  );
+}
+
+type NutProps = {
+  className?: string;
+  hinBiuTng?: boolean;
+  loi?: "Chính" | "Chữ";
+  nhan?: string;
+};
+
+function Nut({ className, hinBiuTng = false, loi = "Chính", nhan = "Tiếp tục" }: NutProps) {
+  const isCh = loi === "Chữ";
+  const isChinh = loi === "Chính";
+  return (
+    <div className={className || `${String.raw`content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] `}${isCh ? "" : String.raw`bg-[var(--chính\/mặc-định,#004cdc)]`}`} id={isCh ? "node-41_1710" : "node-41_1704"}>
+      {isChinh && hinBiuTng && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2386" data-name="Biểu tượng">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng} />
+        </div>
+      )}
+      {isChinh && (
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/trên-nền-màu,white)] whitespace-nowrap" data-node-id="41:1705">
+          {nhan}
+        </p>
+      )}
+      {isCh && hinBiuTng && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="49:2392" data-name="Biểu tượng">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng1} />
+        </div>
+      )}
+      {isCh && (
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chính\/mặc-định,#004cdc)] whitespace-nowrap" data-node-id="41:1711">
+          {nhan}
+        </p>
+      )}
+    </div>
+  );
+}
+
+type ChipChDProps = {
+  className?: string;
+  daOn?: boolean;
+  tenChD?: string;
+};
+
+function ChipChD({ className, daOn = false, tenChD = "Cây AVL" }: ChipChDProps) {
+  return (
+    <div className={className || "content-stretch flex h-[48px] items-center pr-[8px] relative"} data-node-id="49:2596" data-name="Chip chủ đề">
+      <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] h-[32px] items-center overflow-clip pl-[var(--khoảng-cách\/12,12px)] pr-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" data-node-id="49:2597" data-name="Viên">
+        {daOn && (
+          <div className="overflow-clip relative shrink-0 size-[16px]" data-node-id="49:2598" data-name="Dấu đã ôn">
+            <div className="absolute left-0 size-[16px] top-0" data-node-id="49:2602" data-name="check-circle-fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckCircleFill} />
+            </div>
+          </div>
+        )}
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/chính,#111c2d)] whitespace-nowrap" data-node-id="49:2599">
+          {tenChD}
+        </p>
+        {daOn && (
+          <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--hoàn-thành\/mặc-định,#00675e)] whitespace-nowrap" data-node-id="49:2600">
+            Đã ôn
+          </p>
+        )}
+        <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[24px]" data-node-id="49:2601" data-name="Nút bỏ">
+          <div className="relative shrink-0 size-[16px]" data-node-id="49:2604" data-name="x-lg">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgXLg} />
+          </div>
+        </div>
+      </div>
+      <div className="-translate-y-1/2 absolute right-0 size-[48px] top-1/2" data-node-id="49:2606" data-name="Vùng chạm nút bỏ" />
+    </div>
+  );
+}
+
+type DongLchOnProps = {
+  className?: string;
+  chD?: string;
+  ngay?: string;
+  trngThai?: "Mặc định" | "Hôm nay";
+};
+
+function DongLchOn({ className, chD = "Cây AVL", ngay = "Thứ 5, 16/10", trngThai = "Mặc định" }: DongLchOnProps) {
+  const isHomNay = trngThai === "Hôm nay";
+  return (
+    <div className={className || `${String.raw`content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] w-[326px] `}${isHomNay ? String.raw`bg-[var(--nền\/chọn,#dce1ff)] text-[color:var(--chính\/chữ-trên-nền-chọn,#00164e)]` : String.raw`text-[color:var(--ai\/chữ-trên-nền,#25005a)]`}`} id={isHomNay ? "node-49_2592" : "node-49_2589"}>
+      <p className="font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] relative shrink-0 text-[12px] w-[100px]" data-node-id="49:2590">
+        {ngay}
+      </p>
+      <p className="flex-[1_0_0] font-['Be_Vietnam_Pro:Regular'] leading-[18px] min-w-px overflow-hidden relative text-[13px] text-ellipsis" data-node-id="49:2591">
+        {chD}
+      </p>
+    </div>
+  );
+}
+
+type NhanTrngThaiProps = {
+  className?: string;
+  loi?: "AI đề xuất";
+};
+
+function NhanTrngThai({ className, loi = "AI đề xuất" }: NhanTrngThaiProps) {
+  return (
+    <div className={className || "bg-[var(--ai\\/nền,#eaddff)] content-stretch flex gap-[var(--khoảng-cách\\/4,4px)] items-center px-[var(--khoảng-cách\\/8,8px)] py-[var(--khoảng-cách\\/4,4px)] relative rounded-[var(--bo-góc\\/8,8px)]"} data-node-id="41:1719">
+      <div className="relative shrink-0 size-[16px]" data-node-id="41:1733" data-name="Biểu tượng">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng2} />
+      </div>
+      <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] not-italic relative shrink-0 text-[11px] text-[color:var(--ai\/chữ-trên-nền,#25005a)] whitespace-nowrap" data-node-id="41:1720">
+        AI đề xuất
+      </p>
+    </div>
+  );
+}
+
+type ThongBaoTrongTrangProps = {
+  className?: string;
+  hanhDng?: string;
+  hinHanhDng?: boolean;
+  loi?: "Cảnh báo";
+  niDung?: string;
+  tieuD?: string;
+};
+
+function ThongBaoTrongTrang({ className, hanhDng = "Mở cài đặt", hinHanhDng = false, loi = "Cảnh báo", niDung = "Lập trình di động 07:30–09:00 đã có trong lịch thứ Tư.", tieuD = "Trùng giờ với buổi học khác" }: ThongBaoTrongTrangProps) {
+  return (
+    <div className={className || "bg-[var(--lỗi\\/nền,#ffdad6)] content-stretch flex gap-[var(--khoảng-cách\\/12,12px)] items-start p-[var(--khoảng-cách\\/12,12px)] relative rounded-[var(--bo-góc\\/12,12px)] w-[358px]"} data-node-id="46:2080">
+      <div className="relative shrink-0 size-[20px]" data-node-id="46:2081" data-name="Biểu tượng cảnh báo">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTngCnhBao} />
+      </div>
+      <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--khoảng-cách\/4,4px)] items-start min-w-px not-italic overflow-clip relative" data-node-id="46:2085" data-name="Văn bản">
+        <p className="font-['Be_Vietnam_Pro:Bold'] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--lỗi\/chữ-trên-nền,#93000a)] w-full" data-node-id="46:2086">
+          {tieuD}
+        </p>
+        <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--lỗi\/chữ-trên-nền,#93000a)] w-full" data-node-id="46:2087">
+          {niDung}
+        </p>
+        {hinHanhDng && (
+          <div className="flex flex-col font-['Be_Vietnam_Pro:SemiBold'] h-[48px] justify-center leading-[0] relative shrink-0 text-[13px] text-[color:var(--chính\/mặc-định,#004cdc)] w-full" data-node-id="46:2088">
+            <p className="leading-[18px]">{hanhDng}</p>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default function Component50KHochOnTp() {
+  return (
+    <div className="bg-[var(--nền\/màn,#f9f9ff)] content-stretch flex flex-col gap-[20px] items-center pb-[96px] pt-[80px] relative size-full" data-node-id="52:272" data-name="50. Kế hoạch ôn tập">
+      <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex flex-col gap-[8px] items-start overflow-clip p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 w-[358px]" data-node-id="52:273" data-name="Kỳ thi và tiến độ">
+        <div className="content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0 w-full" data-node-id="52:274" data-name="Hàng đầu">
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start min-w-px not-italic overflow-clip relative" data-node-id="52:275" data-name="Văn bản">
+            <p className="font-['Be_Vietnam_Pro:Bold'] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] w-full" data-node-id="52:276">
+              Cấu trúc dữ liệu và giải thuật
+            </p>
+            <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="52:277">
+              Thi giữa kỳ · Thứ 5, 23 tháng 10
+            </p>
+          </div>
+          <Nut className="content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" loi="Chữ" nhan="Đổi kỳ thi" />
+        </div>
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] w-full" data-node-id="52:282">
+          Còn 8 ngày
+        </p>
+        <div className="bg-[var(--nền\/phụ-2,#e7eeff)] h-[8px] overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 w-full" data-node-id="52:283" data-name="Thanh tiến độ">
+          <div className="absolute bg-[var(--hoàn-thành\/mặc-định,#00675e)] h-[8px] left-0 rounded-[var(--bo-góc\/tròn,9999px)] top-0 w-[109px]" data-node-id="52:284" data-name="Phần đã ôn" />
+        </div>
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[16px] not-italic relative shrink-0 text-[12px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="52:285">
+          Đã ôn 2/6 chủ đề
+        </p>
+      </div>
+      <ThongBaoTrongTrang className="bg-[var(--lỗi\/nền,#ffdad6)] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] items-start p-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/12,12px)] shrink-0 w-[358px]" niDung="Cây nhị phân tìm kiếm chưa ôn xong hôm qua. Lịch ôn bên dưới chia lại phần còn lại cho 8 ngày." tieuD="Còn 1 chủ đề chưa ôn kịp" />
+      <div className="bg-[var(--ai\/nền,#eaddff)] content-stretch flex flex-col gap-[var(--khoảng-cách\/12,12px)] items-start overflow-clip p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shrink-0 w-[358px]" data-node-id="52:295" data-name="Lịch ôn đề xuất">
+        <NhanTrngThai className="bg-[var(--ai\/nền,#eaddff)] content-stretch flex gap-[var(--khoảng-cách\/4,4px)] items-center px-[var(--khoảng-cách\/8,8px)] py-[var(--khoảng-cách\/4,4px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0" />
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:Regular'] leading-[18px] min-w-full not-italic relative shrink-0 text-[13px] text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-[min-content]" data-node-id="52:333">
+          Dời phần trễ vào hôm nay, giữ ngày cuối để ôn tổng hợp.
+        </p>
+        <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="52:334" data-name="Các ngày ôn">
+          <DongLchOn chD="Cây nhị phân tìm kiếm (ôn bù)" className="[word-break:break-word] bg-[var(--nền\/chọn,#dce1ff)] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--chính\/chữ-trên-nền-chọn,#00164e)] w-full" ngay="Hôm nay, 15/10" trngThai="Hôm nay" />
+          <DongLchOn className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" />
+          <DongLchOn chD="Cây AVL: bài tập phép xoay" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Thứ 6, 17/10" />
+          <DongLchOn chD="Bảng băm" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Thứ 7, 18/10" />
+          <DongLchOn chD="Bảng băm: bài tập" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Chủ nhật, 19/10" />
+          <DongLchOn chD="Đồ thị" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Thứ 2, 20/10" />
+          <DongLchOn chD="Đồ thị: bài tập" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Thứ 3, 21/10" />
+          <DongLchOn chD="Ôn tổng hợp" className="[word-break:break-word] content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[48px] items-center not-italic px-[var(--khoảng-cách\/12,12px)] relative rounded-[var(--bo-góc\/8,8px)] shrink-0 text-[color:var(--ai\/chữ-trên-nền,#25005a)] w-full" ngay="Thứ 4, 22/10" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 w-[358px]" data-node-id="52:296" data-name="Chủ đề cần ôn">
+        <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[22px] min-w-full not-italic relative shrink-0 text-[16px] text-[color:var(--chữ\/chính,#111c2d)] w-[min-content]" data-node-id="52:359">
+          Chủ đề cần ôn
+        </p>
+        <div className="content-start flex flex-wrap gap-[0px_8px] items-start overflow-clip relative shrink-0 w-full" data-node-id="52:360" data-name="Danh sách chủ đề">
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" daOn tenChD="Danh sách liên kết" />
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" daOn tenChD="Ngăn xếp và hàng đợi" />
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" tenChD="Cây nhị phân tìm kiếm" />
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" />
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" tenChD="Bảng băm" />
+          <ChipChD className="content-stretch flex h-[48px] items-center pr-[8px] relative shrink-0" tenChD="Đồ thị" />
+        </div>
+        <Nut className="content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0" loi="Chữ" nhan="Thêm chủ đề" />
+      </div>
+      <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex gap-[12px] items-center overflow-clip p-[var(--khoảng-cách\/16,16px)] relative rounded-[var(--bo-góc\/16,16px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 w-[358px]" data-node-id="52:297" data-name="Nhắc lịch ôn">
+        <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shrink-0 size-[40px]" data-node-id="52:298" data-name="Ô biểu tượng">
+          <div className="relative shrink-0 size-[20px]" data-node-id="52:327" data-name="bell">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBell} />
+          </div>
+        </div>
+        <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[4px] items-start min-w-px not-italic overflow-clip relative" data-node-id="52:299" data-name="Văn bản">
+          <p className="font-['Be_Vietnam_Pro:Bold'] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--chữ\/chính,#111c2d)] w-full" data-node-id="52:300">
+            Nhắc lịch ôn
+          </p>
+          <p className="font-['Be_Vietnam_Pro:Regular'] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--chữ\/phụ,#434655)] w-full" data-node-id="52:301">
+            Mỗi ngày lúc 20:00
+          </p>
+        </div>
+        <div className="content-stretch flex h-[48px] items-center justify-center overflow-clip relative shrink-0 w-[52px]" data-node-id="52:302" data-name="Vùng chạm công tắc">
+          <CongTc className="h-[32px] relative shrink-0 w-[52px]" />
+        </div>
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--khoảng-cách\/8,8px)] h-[64px] items-center left-0 px-[var(--khoảng-cách\/16,16px)] top-0 w-[390px]" data-node-id="52:305" data-name="Thanh tiêu đề">
+        <div className="absolute bg-[var(--nền\/màn,#f9f9ff)] inset-0 opacity-80" data-node-id="I52:305;41:1780" data-name="Nền" />
+        <div className="bg-[var(--nền\/thẻ,white)] content-stretch flex items-center justify-center overflow-clip relative rounded-[var(--bo-góc\/tròn,9999px)] shadow-[0px_4px_12px_0px_#111c2d0f,0px_1px_3px_0px_#111c2d0f] shrink-0 size-[40px]" data-node-id="I52:305;41:1781" data-name="Nút quay lại">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I52:305;41:1782" data-name="Biểu tượng">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBiuTng3} />
+          </div>
+        </div>
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Be_Vietnam_Pro:SemiBold'] leading-[24px] min-w-px not-italic overflow-hidden relative text-[18px] text-[color:var(--chữ\/chính,#111c2d)] text-ellipsis whitespace-nowrap" data-node-id="I52:305;41:1789">
+          Kế hoạch ôn tập
+        </p>
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/8,8px)] items-start overflow-clip relative shrink-0 size-[40px]" data-node-id="I52:305;41:1790" data-name="Nhóm nút" />
+      </div>
+      <div className="absolute bottom-0 content-stretch flex flex-col items-start left-0 pb-[var(--khoảng-cách\/16,16px)] right-0" data-node-id="52:431" data-name="Thanh hành động">
+        <div className="absolute bg-[var(--nền\/thẻ,white)] inset-[0_0_28px_0] opacity-90" data-node-id="I52:431;43:1941" data-name="Nền" />
+        <div className="absolute bg-[var(--viền\/trang-trí,#c3c6d7)] h-px left-0 right-0 top-0" data-node-id="I52:431;43:1942" data-name="Đường chia" />
+        <div className="content-stretch flex gap-[var(--khoảng-cách\/12,12px)] h-[72px] items-center overflow-clip px-[var(--khoảng-cách\/16,16px)] py-[var(--khoảng-cách\/12,12px)] relative shrink-0 w-full" data-node-id="I52:431;43:1943" data-name="Hàng nút">
+          <div className="bg-[var(--nền\/phụ-2,#e7eeff)] content-stretch flex flex-[1_0_0] gap-[8px] h-[48px] items-center justify-center min-w-px px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="I52:431;43:1944" data-name="Nút phụ">
+            <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chính\/mặc-định,#004cdc)] whitespace-nowrap" data-node-id="I52:431;43:1944;41:1707">
+              Giữ lịch cũ
+            </p>
+          </div>
+          <div className="bg-[var(--chính\/mặc-định,#004cdc)] content-stretch flex flex-[1_0_0] gap-[8px] h-[48px] items-center justify-center min-w-px px-[var(--khoảng-cách\/24,24px)] relative rounded-[var(--bo-góc\/tròn,9999px)]" data-node-id="I52:431;43:1946" data-name="Nút chính">
+            <p className="[word-break:break-word] font-['Be_Vietnam_Pro:SemiBold'] leading-[20px] not-italic relative shrink-0 text-[14px] text-[color:var(--chữ\/trên-nền-màu,white)] whitespace-nowrap" data-node-id="I52:431;43:1946;41:1705">
+              Áp dụng kế hoạch
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Tiêu đề thẻ: Font(family: "Be Vietnam Pro", style: Bold, size: 14, weight: 700, lineHeight: 20, letterSpacing: 0), Nội dung nhỏ: Font(family: "Be Vietnam Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Nút: Font(family: "Be Vietnam Pro", style: SemiBold, size: 14, weight: 600, lineHeight: 20, letterSpacing: 0), Tiêu đề khu: Font(family: "Be Vietnam Pro", style: SemiBold, size: 16, weight: 600, lineHeight: 22, letterSpacing: 0), Nhãn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 0), Bóng/Thẻ: Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 1), radius: 3, spread: 0); Effect(type: DROP_SHADOW, color: #111C2D0F, offset: (0, 4), radius: 12, spread: 0), Chú thích: Font(family: "Be Vietnam Pro", style: SemiBold, size: 11, weight: 600, lineHeight: 16, letterSpacing: 0), Nhãn/Thường: Font(family: "Be Vietnam Pro", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0), Tiêu đề màn: Font(family: "Be Vietnam Pro", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
